@@ -1,17 +1,7 @@
-import zhCN from "../../locales/zh-CN.json";
+import zhCN from "../../locales/zh_CN.json";
 
-type Dict = Record<string, unknown>;
-const dict = zhCN as Dict;
-
-function getByPath(obj: Dict, path: string): string | undefined {
-  let cur: unknown = obj;
-  for (const part of path.split(".")) {
-    if (!cur || typeof cur !== "object") return undefined;
-    cur = (cur as Dict)[part];
-  }
-  return typeof cur === "string" ? cur : undefined;
-}
+const dict = zhCN as Record<string, string>;
 
 export function t(key: string, fallback: string): string {
-  return getByPath(dict, key) ?? fallback;
+  return dict[key] ?? fallback;
 }
