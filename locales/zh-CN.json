@@ -1,1 +1,4 @@
-
+{
+  "app.title": "PID Tuna - 黑匣子调参分析",
+  "upload.prompt": "拖入或选择 Betaflight 黑匣子日志 (.bbl / .bfl)"
+}
