@@ -1,6 +1,6 @@
 {
   "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
-  "productName": "PIDTuna",
+  "productName": "PIDTuna - 调参",
   "version": "../package.json",
   "identifier": "com.pidtuna.app",
   "build": {
