@@ -1,4 +1,4 @@
-import zhCN from "../../locales/zh_CN.json";
+import zhCN from "../../locales/zh-CN.json";
 
 const dict = zhCN as Record<string, string>;
 
